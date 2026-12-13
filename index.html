@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ps" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#07152f">
+<title>روښانه اکاډمي | Bright Academy</title>
+<style>
+:root{--navy:#07152f;--blue:#1769ff;--cyan:#21d4fd;--gold:#ffc857;--white:#f7fbff;--muted:#b8c6df}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:#07152f;color:var(--white);overflow-x:hidden}
+a{color:inherit;text-decoration:none}button,input,textarea,select{font:inherit}
+header{position:sticky;top:0;z-index:20;background:#07152feF;backdrop-filter:blur(14px);border-bottom:1px solid #ffffff18}
+.nav{max-width:1180px;margin:auto;padding:14px 22px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+.logo{font-size:21px;font-weight:900;color:white}.logo span{color:var(--cyan)}
+nav{display:flex;gap:20px;align-items:center}nav a{font-size:14px;color:#dce8ff}nav a:hover{color:var(--cyan)}
+.controls{display:flex;gap:8px;align-items:center}.lang{border:1px solid #ffffff40;background:#10274d;color:white;border-radius:10px;padding:9px 11px;cursor:pointer}
+.whatsapp{background:#19c66a;color:#052417;border:0;border-radius:12px;padding:11px 16px;font-weight:800;cursor:pointer;box-shadow:0 8px 25px #19c66a44}
+.hero{position:relative;min-height:660px;display:grid;place-items:center;overflow:hidden;background:radial-gradient(ellipse at 50% 30%,#174d93 0%,#0a2148 40%,#07152f 75%)}
+.hero:before,.hero:after{content:"";position:absolute;width:420px;height:420px;border:1px solid #6bdcff55;border-radius:50%;animation:orbit 18s linear infinite}
+.hero:after{width:620px;height:620px;animation-duration:28s;border-color:#ffc85733}
+@keyframes orbit{to{transform:rotate(360deg)}}
+.hero-inner{position:relative;z-index:2;text-align:center;max-width:920px;padding:80px 22px}
+.kicker{display:inline-block;border:1px solid #70dcff77;background:#0d397077;padding:9px 16px;border-radius:99px;color:#b8f3ff;font-size:13px;animation:pulse 2.4s infinite}
+h1{font-size:clamp(36px,6vw,68px);line-height:1.2;margin:22px 0 15px;font-weight:950}
+.gradient{background:linear-gradient(90deg,#fff,#6de4ff,#ffc857);background-clip:text;color:transparent}
+.hero p{color:#c7d7f1;font-size:18px;line-height:1.9;max-width:700px;margin:0 auto 28px}
+.hero-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap}
+.btn{display:inline-block;padding:14px 22px;border-radius:13px;font-weight:800;transition:.3s;cursor:pointer;border:0}
+.btn.primary{background:linear-gradient(100deg,#21d4fd,#1769ff);color:white;box-shadow:0 12px 35px #1769ff55}
+.btn.ghost{border:1px solid #ffffff55;color:white;background:#ffffff0d}.btn:hover{transform:translateY(-5px) scale(1.03)}
+.float-card{position:absolute;z-index:1;border:1px solid #ffffff35;background:#ffffff13;backdrop-filter:blur(12px);border-radius:18px;padding:16px 20px;box-shadow:0 15px 45px #0004;animation:float 5s ease-in-out infinite}
+.float-card b{display:block;font-size:24px;color:var(--gold)}.fc1{top:19%;left:8%}.fc2{bottom:17%;right:7%;animation-delay:-2s}.fc3{top:24%;right:10%;animation-delay:-3s}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-2deg)}50%{transform:translateY(-22px) rotate(2deg)}}
+@keyframes pulse{50%{box-shadow:0 0 28px #21d4fd55}}
+section{padding:82px 22px}.wrap{max-width:1180px;margin:auto}.section-head{text-align:center;margin-bottom:38px}.section-head small{color:var(--cyan);font-weight:bold;letter-spacing:1px}.section-head h2{font-size:clamp(28px,4vw,42px);margin:12px 0}.section-head p{color:var(--muted);line-height:1.8}
+.courses{background:linear-gradient(180deg,#091a38,#0a1c3a)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.course{background:linear-gradient(145deg,#142d54,#0c1d3c);border:1px solid #ffffff18;border-radius:22px;overflow:hidden;transition:.4s;transform-style:preserve-3d}
+.course:hover{transform:translateY(-12px) rotateX(2deg);border-color:#21d4fd99;box-shadow:0 22px 50px #0005}
+.art{height:190px;display:grid;place-items:center;position:relative;overflow:hidden}
+.art:before{content:"";position:absolute;width:180px;height:180px;border-radius:50%;background:#ffffff22;animation:artpulse 5s infinite}
+@keyframes artpulse{50%{transform:scale(1.35);opacity:.4}}
+.art svg{width:120px;height:120px;position:relative;z-index:1;filter:drop-shadow(0 12px 12px #0005);animation:float 4s ease-in-out infinite}
+.web-art{background:linear-gradient(135deg,#0877a9,#182b77)}.graphic-art{background:linear-gradient(135deg,#8d2be2,#ec6c8e)}.english-art{background:linear-gradient(135deg,#087d78,#153e73)}.quran-art{background:linear-gradient(135deg,#166b4d,#0e3450)}.computer-art{background:linear-gradient(135deg,#a85b19,#563080)}.freelance-art{background:linear-gradient(135deg,#1b58a0,#1c8c9a)}
+.course-body{padding:22px}.course h3{font-size:21px;margin:0 0 10px}.course p{color:#bdcbe1;line-height:1.8;font-size:14px;min-height:74px}.course .btn{padding:10px 14px;font-size:13px}
+.features{background:#07152f}.feature-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.feature{padding:24px;border-radius:18px;background:#10264a;border:1px solid #ffffff14;animation:fadeup 1s both}
+.feature:nth-child(2){animation-delay:.2s}.feature:nth-child(3){animation-delay:.4s}
+@keyframes fadeup{from{opacity:0;transform:translateY(35px)}to{opacity:1;transform:translateY(0)}}
+.feature .ico{font-size:30px}.feature h3{margin:12px 0 7px}.feature p{color:var(--muted);line-height:1.8;font-size:14px}
+.contact{background:linear-gradient(140deg,#0b2850,#07152f)}
+.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:35px;align-items:start}
+.contact-info h2{font-size:36px}.contact-info p{color:var(--muted);line-height:1.9}
+.contact-card{background:#ffffff0d;border:1px solid #ffffff24;padding:25px;border-radius:22px}
+form{display:grid;gap:13px}label{font-size:13px;color:#d8e6fa}input,textarea,select{width:100%;padding:13px 14px;border-radius:11px;border:1px solid #ffffff2c;background:#081a36;color:white;outline:none}input:focus,textarea:focus,select:focus{border-color:var(--cyan)}textarea{min-height:90px;resize:vertical}option{background:#081a36}
+footer{text-align:center;padding:25px;color:#9fb2d0;border-top:1px solid #ffffff17;font-size:13px}
+.reveal{opacity:0;transform:translateY(35px);transition:opacity .8s,transform .8s}.reveal.visible{opacity:1;transform:none}
+@media(max-width:850px){nav{display:none}.grid{grid-template-columns:repeat(2,1fr)}.feature-grid{grid-template-columns:1fr 1fr}.fc1{left:2%;top:10%}.fc3{right:2%;top:12%}.fc2{right:4%;bottom:8%}}
+@media(max-width:600px){.grid,.feature-grid,.contact-grid{grid-template-columns:1fr}.hero{min-height:620px}.hero p{font-size:15px}.float-card{font-size:11px;padding:10px}.float-card b{font-size:18px}.fc1{top:7%;left:3%}.fc3{top:9%;right:3%}.fc2{bottom:5%;right:4%}section{padding:62px 17px}.logo{font-size:17px}.whatsapp{padding:9px 11px}}
+</style>
+</head>
+<body>
+<header><div class="nav">
+<a class="logo" href="#">روښانه <span>اکاډمي</span></a>
+<nav><a href="#courses" data-ps="کورسونه" data-en="Courses" data-fa="دوره‌ها">کورسونه</a><a href="#about" data-ps="زموږ په اړه" data-en="About" data-fa="درباره ما">زموږ په اړه</a><a href="#contact" data-ps="اړیکه" data-en="Contact" data-fa="تماس">اړیکه</a></nav>
+<div class="controls"><select class="lang" id="language" aria-label="Language"><option value="ps">پښتو</option><option value="en">English</option><option value="fa">دری</option></select><a class="whatsapp" href="https://wa.me/93780197833" target="_blank" rel="noopener">WhatsApp</a></div>
+</div></header>
+<main>
+<section class="hero">
+<div class="float-card fc1"><b>6+</b><span data-ps="ګټور کورسونه" data-en="Useful courses" data-fa="دوره‌های مفید">ګټور کورسونه</span></div>
+<div class="float-card fc3"><b>3</b><span data-ps="ژبې" data-en="Languages" data-fa="زبان">ژبې</span></div>
+<div class="float-card fc2"><b>∞</b><span data-ps="د زده کړې فرصتونه" data-en="Learning opportunities" data-fa="فرصت‌های یادگیری">د زده کړې فرصتونه</span></div>
+<div class="hero-inner">
+<span class="kicker" data-ps="زده کړه • مهارت • پرمختګ" data-en="LEARN • BUILD • GROW" data-fa="یادگیری • مهارت • پیشرفت">زده کړه • مهارت • پرمختګ</span>
+<h1 data-ps="خپل راتلونکی په <span class='gradient'>مهارتونو</span> جوړ کړه" data-en="Build your future with <span class='gradient'>skills</span>" data-fa="آینده‌ات را با <span class='gradient'>مهارت‌ها</span> بساز">خپل راتلونکی په <span class="gradient">مهارتونو</span> جوړ کړه</h1>
+<p data-ps="د ویب ډیزاین، ګرافیک ډیزاین، انګلیسي ژبې، قرآن کریم او نورو ګټورو مهارتونو زده کړه له موږ سره پیل کړئ." data-en="Start learning web design, graphic design, English, the Holy Quran, and other useful skills with us." data-fa="آموزش طراحی وب، گرافیک، زبان انگلیسی، قرآن کریم و مهارت‌های مفید دیگر را با ما آغاز کنید.">د ویب ډیزاین، ګرافیک ډیزاین، انګلیسي ژبې، قرآن کریم او نورو ګټورو مهارتونو زده کړه له موږ سره پیل کړئ.</p>
+<div class="hero-actions"><a class="btn primary" href="#courses" data-ps="کورسونه وګورئ" data-en="Explore courses" data-fa="دیدن دوره‌ها">کورسونه وګورئ</a><a class="btn ghost" href="#contact" data-ps="همدا اوس نوم لیکنه" data-en="Register now" data-fa="همین حالا ثبت‌نام">همدا اوس نوم لیکنه</a></div>
+</div></section>
+<section class="courses" id="courses"><div class="wrap">
+<div class="section-head reveal"><small data-ps="زموږ پروګرامونه" data-en="OUR PROGRAMS" data-fa="برنامه‌های ما">زموږ پروګرامونه</small><h2 data-ps="خپل خوښ کورس انتخاب کړئ" data-en="Choose your course" data-fa="دوره مورد علاقه‌تان را انتخاب کنید">خپل خوښ کورس انتخاب کړئ</h2><p data-ps="هر کورس د عملي زده کړې او پرمختګ لپاره چمتو شوی." data-en="Each course is designed for practical learning and progress." data-fa="هر دوره برای یادگیری عملی و پیشرفت آماده شده است.">هر کورس د عملي زده کړې او پرمختګ لپاره چمتو شوی.</p></div>
+<div class="grid">
+<article class="course reveal"><div class="art web-art"><svg viewBox="0 0 120 120" fill="none"><rect x="12" y="19" width="96" height="70" rx="9" fill="#e8f7ff"/><path d="M12 32h96" stroke="#1769ff" stroke-width="5"/><circle cx="23" cy="25" r="2.5" fill="#ff6b6b"/><circle cx="32" cy="25" r="2.5" fill="#ffc857"/><rect x="25" y="43" width="27" height="35" rx="4" fill="#21d4fd"/><rect x="59" y="43" width="37" height="7" rx="3" fill="#1769ff"/><rect x="59" y="56" width="30" height="5" rx="2" fill="#8aa8ce"/><rect x="59" y="67" width="22" height="5" rx="2" fill="#8aa8ce"/><path d="M45 90h30l6 10H39z" fill="#a8c8ee"/></svg></div><div class="course-body"><h3 data-ps="ویب ډیزاین" data-en="Web Design" data-fa="طراحی وب">ویب ډیزاین</h3><p data-ps="د HTML، CSS او JavaScript په مرسته ښکلي او ځواب ویونکي ویب‌سایټونه جوړول زده کړئ." data-en="Learn to build beautiful, responsive websites using HTML, CSS, and JavaScript." data-fa="ساخت وب‌سایت‌های زیبا و واکنش‌گرا با HTML، CSS و JavaScript را بیاموزید.">د HTML، CSS او JavaScript په مرسته ښکلي او ځواب ویونکي ویب‌سایټونه جوړول زده کړئ.</p><button class="btn primary choose" data-course="Web Design" data-ps="دا کورس غواړم" data-en="I want this course" data-fa="این دوره را می‌خواهم">دا کورس غواړم</button></div></article>
+<article class="course reveal"><div class="art graphic-art"><svg viewBox="0 0 120 120"><path d="M23 82L77 22l22 20-54 60-25 5z" fill="#fff"/><path d="M77 22l11-12 22 20-11 12z" fill="#ffc857"/><path d="M23 82l22 20-25 5z" fill="#21d4fd"/><circle cx="37" cy="34" r="14" fill="#ffcf5a"/><circle cx="37" cy="34" r="7" fill="#ed5a8b"/></svg></div><div class="course-body"><h3 data-ps="ګرافیک ډیزاین" data-en="Graphic Design" data-fa="طراحی گرافیک">ګرافیک ډیزاین</h3><p data-ps="لوګو، پوسټر، اعلانونه او د ټولنیزو رسنیو مسلکي ډیزاینونه جوړول زده کړئ." data-en="Learn to create logos, posters, ads, and professional social media designs." data-fa="طراحی لوگو، پوستر، تبلیغات و محتوای حرفه‌ای شبکه‌های اجتماعی را بیاموزید.">لوګو، پوسټر، اعلانونه او د ټولنیزو رسنیو مسلکي ډیزاینونه جوړول زده کړئ.</p><button class="btn primary choose" data-course="Graphic Design" data-ps="دا کورس غواړم" data-en="I want this course" data-fa="این دوره را می‌خواهم">دا کورس غواړم</button></div></article>
+<article class="course reveal"><div class="art english-art"><svg viewBox="0 0 120 120"><path d="M15 22q0-8 9-8h72q9 0 9 8v52q0 8-9 8H54L33 101V82H24q-9 0-9-8z" fill="#f4ffff"/><path d="M34 39h52M34 52h38M34 65h29" stroke="#087d78" stroke-width="6" stroke-linecap="round"/><text x="60" y="31" text-anchor="middle" font-size="12" fill="#1769ff" font-weight="bold">ABC</text></svg></div><div class="course-body"><h3 data-ps="انګلیسي اکاډمي" data-en="English Academy" data-fa="آکادمی انگلیسی">انګلیسي اکاډمي</h3><p data-ps="خبرې کول، ګرامر، لوستل، لیکل او ورځنۍ مکالمه په منظم ډول زده کړئ." data-en="Improve speaking, grammar, reading, writing, and everyday conversation." data-fa="مکالمه، دستور زبان، خواندن، نوشتن و گفت‌وگوی روزمره را بیاموزید.">خبرې کول، ګرامر، لوستل، لیکل او ورځنۍ مکالمه په منظم ډول زده کړئ.</p><button class="btn primary choose" data-course="English Academy" data-ps="دا کورس غواړم" data-en="I want this course" data-fa="این دوره را می‌خواهم">دا کورس غواړم</button></div></article>
+<article class="course reveal"><div class="art quran-art"><svg viewBox="0 0 120 120"><path d="M60 22Q38 8 17 20v70q22-12 43 2 21-14 43-2V20Q82 8 60 22z" fill="#f4e6b8" stroke="#fff" stroke-width="3"/><path d="M60 22v70M28 36q14-5 25 2M28 49q14-5 25 2M68 38q12-7 25-2M68 51q12-7 25-2" stroke="#176b4d" stroke-width="4" stroke-linecap="round"/><path d="M60 12v-5m-8 5h16" stroke="#ffc857" stroke-width="3"/></svg></div><div class="course-body"><h3 data-ps="قرآن کریم" data-en="Holy Quran" data-fa="قرآن کریم">قرآن کریم</h3><p data-ps="نوراني قاعده، صحیح تلاوت، تجوید او د قرآن کریم بنسټیزې زده کړې." data-en="Learn Noorani Qaida, correct recitation, Tajweed, and Quran foundations." data-fa="قاعده نورانی، تلاوت صحیح، تجوید و آموزش‌های بنیادی قرآن کریم.">نوراني قاعده، صحیح تلاوت، تجوید او د قرآن کریم بنسټیزې زده کړې.</p><button class="btn primary choose" data-course="Holy Quran" data-ps="دا کورس غواړم" data-en="I want this course" data-fa="این دوره را می‌خواهم">دا کورس غواړم</button></div></article>
+<article class="course reveal"><div class="art computer-art"><svg viewBox="0 0 120 120"><rect x="14" y="15" width="92" height="66" rx="8" fill="#e7f2ff"/><rect x="22" y="23" width="76" height="50" rx="3" fill="#143e78"/><path d="M42 91h36l8 12H34z" fill="#c7d7ef"/><path d="M35 41h18v18H35zM61 41h24v5H61zM61 52h19v5H61z" fill="#21d4fd"/></svg></div><div class="course-body"><h3 data-ps="کمپیوټر بنسټونه" data-en="Computer Basics" data-fa="مبانی کمپیوتر">کمپیوټر بنسټونه</h3><p data-ps="د کمپیوټر کارول، ټایپ، فایلونه، انټرنېټ او دفتري پروګرامونه زده کړئ." data-en="Learn computer use, typing, files, internet, and office applications." data-fa="کار با کمپیوتر، تایپ، فایل‌ها، اینترنت و برنامه‌های اداری را بیاموزید.">د کمپیوټر کارول، ټایپ، فایلونه، انټرنېټ او دفتري پروګرامونه زده کړئ.</p><button class="btn primary choose" data-course="Computer Basics" data-ps="دا کورس غواړم" data-en="I want this course" data-fa="این دوره را می‌خواهم">دا کورس غواړم</button></div></article>
+<article class="course reveal"><div class="art freelance-art"><svg viewBox="0 0 120 120"><circle cx="60" cy="59" r="43" fill="#e9f8ff"/><path d="M37 68l14 14 33-39" stroke="#16a5a2" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M60 8v12M60 98v12M9 59h12M99 59h12" stroke="#ffc857" stroke-width="4" stroke-linecap="round"/></svg></div><div class="course-body"><h3 data-ps="فریلانسینګ او آنلاین کار" data-en="Freelancing & Online Work" data-fa="فریلنسری و کار آنلاین">فریلانسینګ او آنلاین کار</h3><p data-ps="د آنلاین کار، مهارت وړاندې کولو او د فریلانسینګ د پیل بنسټونه زده کړئ." data-en="Learn the basics of online work, presenting your skills, and starting freelancing." data-fa="اصول کار آنلاین، معرفی مهارت‌ها و شروع فریلنسری را بیاموزید.">د آنلاین کار، مهارت وړاندې کولو او د فریلانسینګ د پیل بنسټونه زده کړئ.</p><button class="btn primary choose" data-course="Freelancing & Online Work" data-ps="دا کورس غواړم" data-en="I want this course" data-fa="این دوره را می‌خواهم">دا کورس غواړم</button></div></article>
+</div></div></section>
+<section class="features" id="about"><div class="wrap"><div class="section-head reveal"><small data-ps="ولې موږ؟" data-en="WHY US?" data-fa="چرا ما؟">ولې موږ؟</small><h2 data-ps="زده کړه په اسانه او منظم ډول" data-en="Learning made clear and simple" data-fa="یادگیری آسان و منظم">زده کړه په اسانه او منظم ډول</h2></div><div class="feature-grid">
+<div class="feature"><div class="ico">🎯</div><h3 data-ps="عملي زده کړه" data-en="Practical learning" data-fa="یادگیری عملی">عملي زده کړه</h3><p data-ps="په تمرین او پروژو سره خپل مهارتونه پیاوړي کړئ." data-en="Strengthen your skills through practice and projects." data-fa="مهارت‌های خود را با تمرین و پروژه تقویت کنید.">په تمرین او پروژو سره خپل مهارتونه پیاوړي کړئ.</p></div>
+<div class="feature"><div class="ico">🌐</div><h3 data-ps="درې ژبې" data-en="Three languages" data-fa="سه زبان">درې ژبې</h3><p data-ps="وېب‌سایټ په پښتو، دري او انګلیسي ژبو کې وګورئ." data-en="Use the website in Pashto, Dari, or English." data-fa="وب‌سایت را به پشتو، دری یا انگلیسی ببینید.">وېب‌سایټ په پښتو، دري او انګلیسي ژبو کې وګورئ.</p></div>
+<div class="feature"><div class="ico">💬</div><h3 data-ps="چټکه اړیکه" data-en="Quick contact" data-fa="ارتباط سریع">چټکه اړیکه</h3><p data-ps="د کورس غوښتنه په مستقیم ډول زموږ WhatsApp ته واستوئ." data-en="Send your course request directly to our WhatsApp." data-fa="درخواست دوره خود را مستقیم به واتساپ ما بفرستید.">د کورس غوښتنه په مستقیم ډول زموږ WhatsApp ته واستوئ.</p></div>
+</div></div></section>
+<section class="contact" id="contact"><div class="wrap contact-grid">
+<div class="contact-info reveal"><small style="color:#21d4fd" data-ps="نوم لیکنه او پوښتنې" data-en="REGISTRATION & QUESTIONS" data-fa="ثبت‌نام و پرسش‌ها">نوم لیکنه او پوښتنې</small><h2 data-ps="خپل کورس پیلولو ته چمتو یاست؟" data-en="Ready to start learning?" data-fa="آماده شروع یادگیری هستید؟">خپل کورس پیلولو ته چمتو یاست؟</h2><p data-ps="لاندې فورمه ډکه کړئ. ستاسو د کورس غوښتنه به په WhatsApp کې له چمتو پیغام سره پرانیستل شي." data-en="Fill out the form. Your course request will open in WhatsApp as a prepared message." data-fa="فرم زیر را خانه‌پری کنید. درخواست شما با پیام آماده در واتساپ باز می‌شود.">لاندې فورمه ډکه کړئ. ستاسو د کورس غوښتنه به په WhatsApp کې له چمتو پیغام سره پرانیستل شي.</p><h3>WhatsApp: 0780197833</h3><a class="btn primary" href="https://wa.me/93780197833" target="_blank" rel="noopener">Chat on WhatsApp</a></div>
+<div class="contact-card reveal"><form id="requestForm">
+<div><label for="name" data-ps="ستاسو نوم" data-en="Your name" data-fa="نام شما">ستاسو نوم</label><input id="name" required placeholder="..." /></div>
+<div><label for="phone" data-ps="ستاسو د اړیکې شمېره" data-en="Your phone number" data-fa="شماره تماس شما">ستاسو د اړیکې شمېره</label><input id="phone" required placeholder="07xxxxxxxx" /></div>
+<div><label for="course" data-ps="کوم کورس غواړئ؟" data-en="Which course do you want?" data-fa="کدام دوره را می‌خواهید؟">کوم کورس غواړئ؟</label><select id="course" required><option value="" data-ps="کورس انتخاب کړئ" data-en="Select a course" data-fa="یک دوره انتخاب کنید">کورس انتخاب کړئ</option><option>Web Design</option><option>Graphic Design</option><option>English Academy</option><option>Holy Quran</option><option>Computer Basics</option><option>Freelancing & Online Work</option></select></div>
+<div><label for="message" data-ps="نور معلومات (اختیاري)" data-en="Additional details (optional)" data-fa="معلومات بیشتر (اختیاری)">نور معلومات (اختیاري)</label><textarea id="message" placeholder="..."></textarea></div>
+<button class="whatsapp" type="submit" data-ps="غوښتنه په WhatsApp واستوئ" data-en="Send request on WhatsApp" data-fa="ارسال درخواست در واتساپ">غوښتنه په WhatsApp واستوئ</button>
+</form></div></div></section>
+</main><footer>© <span id="year"></span> <span data-ps="روښانه اکاډمي — ټول حقونه خوندي دي." data-en="Bright Academy — All rights reserved." data-fa="آکادمی روشن — تمام حقوق محفوظ است.">روښانه اکاډمي — ټول حقونه خوندي دي.</span></footer>
+<script>
+const translations={
+ps:{dir:"rtl",title:"روښانه اکاډمي",placeholderName:"خپل نوم ولیکئ",placeholderPhone:"07xxxxxxxx",placeholderMessage:"خپل پیغام ولیکئ",waIntro:"سلام! زه غواړم د لاندې کورس په اړه معلومات ترلاسه کړم.",name:"نوم",phone:"د اړیکې شمېره",course:"غوښتل شوی کورس",details:"نور معلومات"},
+en:{dir:"ltr",title:"Bright Academy",placeholderName:"Enter your name",placeholderPhone:"07xxxxxxxx",placeholderMessage:"Write your message",waIntro:"Hello! I would like information about the following course.",name:"Name",phone:"Phone number",course:"Requested course",details:"Additional details"},
+fa:{dir:"rtl",title:"آکادمی روشن",placeholderName:"نام خود را بنویسید",placeholderPhone:"07xxxxxxxx",placeholderMessage:"پیام خود را بنویسید",waIntro:"سلام! می‌خواهم درباره دوره زیر معلومات بگیرم.",name:"نام",phone:"شماره تماس",course:"دوره درخواستی",details:"معلومات بیشتر"}
+};
+const lang=document.getElementById('language');
+function setLang(code){
+ const t=translations[code];document.documentElement.lang=code;document.documentElement.dir=t.dir;document.title=t.title;
+ document.querySelectorAll('[data-'+code+']').forEach(el=>{el.innerHTML=el.getAttribute('data-'+code)});
+ document.getElementById('name').placeholder=t.placeholderName;document.getElementById('phone').placeholder=t.placeholderPhone;document.getElementById('message').placeholder=t.placeholderMessage;
+}
+lang.addEventListener('change',e=>setLang(e.target.value));setLang('ps');
+document.querySelectorAll('.choose').forEach(btn=>btn.addEventListener('click',()=>{document.getElementById('course').value=btn.dataset.course;document.getElementById('contact').scrollIntoView({behavior:'smooth'});}));
+document.getElementById('requestForm').addEventListener('submit',e=>{
+ e.preventDefault();const t=translations[lang.value],name=document.getElementById('name').value.trim(),phone=document.getElementById('phone').value.trim(),course=document.getElementById('course').value,details=document.getElementById('message').value.trim();
+ const msg=[t.waIntro,`${t.name}: ${name}`,`${t.phone}: ${phone}`,`${t.course}: ${course}`,details?`${t.details}: ${details}`:""].filter(Boolean).join("\n");
+ window.open("https://wa.me/93780197833?text="+encodeURIComponent(msg),"_blank","noopener");
+});
+const observer=new IntersectionObserver(entries=>entries.forEach(entry=>{if(entry.isIntersecting){entry.target.classList.add('visible');observer.unobserve(entry.target)}}),{threshold:.12});
+document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));document.getElementById('year').textContent=new Date().getFullYear();
+</script>
+</body></html>
